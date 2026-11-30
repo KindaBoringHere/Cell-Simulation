@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "EALa+1gIzco=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\schne\\Documents\\Cells Project\\Cells\\Cells.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\schne\\.nuget\\packages\\raylib-cs\\8.1.0\\raylib-cs.8.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
